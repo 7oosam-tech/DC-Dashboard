@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14 20:33 UTC",
+  "last_updated": "2026-12-16 00:06 UTC",
   "stocks": [
     {
       "id": "delta",
@@ -7,16 +7,16 @@
       "ticker": "2308.TW",
       "exchange": "TWSE",
       "country": "Taiwan",
-      "price_local": 940.0,
+      "price_local": 919.0,
       "currency": "TWD",
-      "price_usd": 28.44,
-      "change_pct": -1.67,
-      "high_52w_usd": 78.21,
-      "low_52w_usd": 26.14,
+      "price_usd": 27.75,
+      "change_pct": -1.82,
+      "high_52w_usd": 78.07,
+      "low_52w_usd": 26.09,
       "analyst_target_usd": 80.16,
       "analyst_rating": "Buy",
       "analyst_count": 19,
-      "last_search": "2026-12-14"
+      "last_search": "2026-12-16"
     },
     {
       "id": "liteon",
@@ -24,16 +24,16 @@
       "ticker": "2301.TW",
       "exchange": "TWSE",
       "country": "Taiwan",
-      "price_local": 194.0,
+      "price_local": 186.0,
       "currency": "TWD",
-      "price_usd": 5.87,
-      "change_pct": -1.02,
-      "high_52w_usd": 9.92,
-      "low_52w_usd": 4.22,
+      "price_usd": 5.62,
+      "change_pct": -4.37,
+      "high_52w_usd": 9.91,
+      "low_52w_usd": 4.21,
       "analyst_target_usd": 6.6,
       "analyst_rating": "Buy",
       "analyst_count": 9,
-      "last_search": "2026-12-14"
+      "last_search": "2026-12-16"
     },
     {
       "id": "ls-electric",
@@ -41,16 +41,16 @@
       "ticker": "010120.KS",
       "exchange": "KRX",
       "country": "South Korea",
-      "price_local": 143900.0,
+      "price_local": 145600.0,
       "currency": "KRW",
-      "price_usd": 108.68,
-      "change_pct": 0.28,
-      "high_52w_usd": 253.0,
-      "low_52w_usd": 0.0,
+      "price_usd": 108.28,
+      "change_pct": 1.82,
+      "high_52w_usd": 249.13,
+      "low_52w_usd": 66.93,
       "analyst_target_usd": 142.15,
       "analyst_rating": "Buy",
       "analyst_count": 21,
-      "last_search": "2026-12-14"
+      "last_search": "2026-12-16"
     },
     {
       "id": "samsung-sdi",
@@ -58,16 +58,16 @@
       "ticker": "006400.KS",
       "exchange": "KRX",
       "country": "South Korea",
-      "price_local": 484500.0,
+      "price_local": 477000.0,
       "currency": "KRW",
-      "price_usd": 365.91,
-      "change_pct": 6.37,
-      "high_52w_usd": 546.04,
-      "low_52w_usd": 0.0,
+      "price_usd": 354.73,
+      "change_pct": -1.04,
+      "high_52w_usd": 537.67,
+      "low_52w_usd": 192.61,
       "analyst_target_usd": 426.71,
       "analyst_rating": "Buy",
       "analyst_count": 31,
-      "last_search": "2026-12-14"
+      "last_search": "2026-12-16"
     },
     {
       "id": "exide",
@@ -75,16 +75,16 @@
       "ticker": "EXIDEIND.NS",
       "exchange": "NSE",
       "country": "India",
-      "price_local": 396.9,
+      "price_local": 394.2,
       "currency": "INR",
-      "price_usd": 4.31,
-      "change_pct": 2.2,
-      "high_52w_usd": 5.39,
-      "low_52w_usd": 3.11,
+      "price_usd": 4.3,
+      "change_pct": -0.71,
+      "high_52w_usd": 5.41,
+      "low_52w_usd": 3.13,
       "analyst_target_usd": 4.19,
       "analyst_rating": "Buy",
       "analyst_count": 23,
-      "last_search": "2026-12-14"
+      "last_search": "2026-12-16"
     },
     {
       "id": "amara-raja",
@@ -92,16 +92,16 @@
       "ticker": "ARE&M.NS",
       "exchange": "NSE",
       "country": "India",
-      "price_local": 728.2,
+      "price_local": 726.4,
       "currency": "INR",
-      "price_usd": 7.9,
-      "change_pct": 1.68,
-      "high_52w_usd": 11.04,
-      "low_52w_usd": 7.27,
+      "price_usd": 7.92,
+      "change_pct": -0.25,
+      "high_52w_usd": 11.09,
+      "low_52w_usd": 7.3,
       "analyst_target_usd": 11.42,
       "analyst_rating": "Hold",
       "analyst_count": 14,
-      "last_search": "2026-12-14"
+      "last_search": "2026-12-16"
     },
     {
       "id": "thermax",
@@ -109,16 +109,16 @@
       "ticker": "THERMAX.NS",
       "exchange": "NSE",
       "country": "India",
-      "price_local": 2677.4,
+      "price_local": 2701.6,
       "currency": "INR",
-      "price_usd": 29.05,
-      "change_pct": 0.13,
-      "high_52w_usd": 57.26,
-      "low_52w_usd": 28.64,
+      "price_usd": 29.45,
+      "change_pct": 1.09,
+      "high_52w_usd": 57.53,
+      "low_52w_usd": 28.78,
       "analyst_target_usd": 40.35,
       "analyst_rating": "Hold",
       "analyst_count": 20,
-      "last_search": "2026-12-14"
+      "last_search": "2026-12-16"
     },
     {
       "id": "kirloskar",
@@ -126,16 +126,16 @@
       "ticker": "KECL.NS",
       "exchange": "NSE",
       "country": "India",
-      "price_local": 113.25,
+      "price_local": 113.77,
       "currency": "INR",
-      "price_usd": 1.23,
-      "change_pct": -3.46,
-      "high_52w_usd": 1.68,
+      "price_usd": 1.24,
+      "change_pct": 0.46,
+      "high_52w_usd": 1.69,
       "low_52w_usd": 0.82,
       "analyst_target_usd": 11.03,
       "analyst_rating": "Hold",
       "analyst_count": 0,
-      "last_search": "2026-12-14"
+      "last_search": "2026-12-16"
     },
     {
       "id": "asetek",
@@ -152,7 +152,7 @@
       "analyst_target_usd": null,
       "analyst_rating": "",
       "analyst_count": 0,
-      "last_search": "2026-12-14"
+      "last_search": "2026-12-16"
     },
     {
       "id": "alfa-laval",
@@ -160,16 +160,16 @@
       "ticker": "ALFA.ST",
       "exchange": "STO",
       "country": "Sweden",
-      "price_local": 536.8,
+      "price_local": 527.6,
       "currency": "SEK",
-      "price_usd": 50.93,
-      "change_pct": 0.19,
-      "high_52w_usd": 56.49,
-      "low_52w_usd": 42.47,
+      "price_usd": 50.07,
+      "change_pct": -1.71,
+      "high_52w_usd": 56.5,
+      "low_52w_usd": 42.48,
       "analyst_target_usd": 58.89,
       "analyst_rating": "Buy",
       "analyst_count": 16,
-      "last_search": "2026-12-14"
+      "last_search": "2026-12-16"
     },
     {
       "id": "modine",
@@ -177,16 +177,16 @@
       "ticker": "MOD",
       "exchange": "NYSE",
       "country": "USA",
-      "price_local": 253.79,
+      "price_local": 253.2,
       "currency": "USD",
-      "price_usd": 253.79,
-      "change_pct": 0.31,
+      "price_usd": 253.2,
+      "change_pct": 0.03,
       "high_52w_usd": 323.25,
       "low_52w_usd": 87.84,
       "analyst_target_usd": 265.57,
       "analyst_rating": "Strong Buy",
       "analyst_count": 8,
-      "last_search": "2026-12-14"
+      "last_search": "2026-12-16"
     },
     {
       "id": "aaon",
@@ -194,16 +194,16 @@
       "ticker": "AAON",
       "exchange": "NASDAQ",
       "country": "USA",
-      "price_local": 82.65,
+      "price_local": 82.81,
       "currency": "USD",
-      "price_usd": 82.65,
-      "change_pct": -3.47,
+      "price_usd": 82.81,
+      "change_pct": 1.12,
       "high_52w_usd": 150.46,
       "low_52w_usd": 53.13,
       "analyst_target_usd": 119.0,
       "analyst_rating": "Strong Buy",
       "analyst_count": 5,
-      "last_search": "2026-12-14"
+      "last_search": "2026-12-16"
     },
     {
       "id": "ait",
@@ -211,16 +211,16 @@
       "ticker": "AIT",
       "exchange": "NYSE",
       "country": "USA",
-      "price_local": 286.02,
+      "price_local": 281.43,
       "currency": "USD",
-      "price_usd": 286.02,
-      "change_pct": -0.84,
+      "price_usd": 281.43,
+      "change_pct": -1.69,
       "high_52w_usd": 374.8,
       "low_52w_usd": 250.9,
       "analyst_target_usd": 330.0,
       "analyst_rating": "Strong Buy",
       "analyst_count": 8,
-      "last_search": "2026-12-14"
+      "last_search": "2026-12-16"
     },
     {
       "id": "dnow",
@@ -228,16 +228,16 @@
       "ticker": "DNOW",
       "exchange": "NYSE",
       "country": "USA",
-      "price_local": 12.65,
+      "price_local": 12.32,
       "currency": "USD",
-      "price_usd": 12.65,
-      "change_pct": -1.06,
+      "price_usd": 12.32,
+      "change_pct": -2.69,
       "high_52w_usd": 17.26,
       "low_52w_usd": 10.94,
       "analyst_target_usd": 17.67,
       "analyst_rating": "Strong Buy",
       "analyst_count": 3,
-      "last_search": "2026-12-14"
+      "last_search": "2026-12-16"
     }
   ]
 }
